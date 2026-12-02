@@ -34,4 +34,4 @@ Curso académico: **2026/2027**  
 
 ## Prácticas del Trimestre
 
-*   **Práctica de Servidores Web:** [Acceder al repositorio de la práctica de Servidores Web](https://github.com/tu-usuario/nombre-de-tu-repositorio-servidores)
+*   **Práctica de Servidores Web:** [Acceder al repositorio de la práctica de Servidores Web](https://github.com/jblaqui2312/Practica-Servidores-web)
