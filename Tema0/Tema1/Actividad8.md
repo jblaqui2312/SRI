@@ -17,8 +17,7 @@ sudo chown -R $USER:$USER /var/www/sitio1.local/public_html
 sudo chmod -R 755 /var/www
 ```
 
-![Captura](<img width="837" height="82" alt="image" src="https://github.com/user-attachments/assets/457bf590-f01a-4341-a7a5-6fadc7e6faac" />
-)
+![Captura](https://github.com/user-attachments/assets/457bf590-f01a-4341-a7a5-6fadc7e6faac)
 
 Crea la página de inicio de prueba:
 
@@ -26,8 +25,7 @@ Crea la página de inicio de prueba:
 sudo nano /var/www/sitio1.local/public_html/index.html
 ```
 
-![Captura](<img width="1077" height="48" alt="image" src="https://github.com/user-attachments/assets/91ef4e4b-a093-4a2c-87f5-e3ba9e5df8cc" />
-)
+![Captura](https://github.com/user-attachments/assets/91ef4e4b-a093-4a2c-87f5-e3ba9e5df8cc)
 
 Pega este contenido, guarda (Ctrl + O, Enter) y sal (Ctrl + X):
 
@@ -43,8 +41,7 @@ Pega este contenido, guarda (Ctrl + O, Enter) y sal (Ctrl + X):
 </html>
 ```
 
-![Captura](<img width="1083" height="283" alt="image" src="https://github.com/user-attachments/assets/7ac63c16-ccaf-4d2a-a973-c89b8781a260" />
-)
+![Captura](https://github.com/user-attachments/assets/7ac63c16-ccaf-4d2a-a973-c89b8781a260)
 
 ## Paso 2: Crear el archivo de configuración del Virtual Host
 En Apache en Ubuntu, cada sitio suele tener su propio archivo .conf dentro de /etc/apache2/sites-available/.
@@ -53,8 +50,7 @@ En Apache en Ubuntu, cada sitio suele tener su propio archivo .conf dentro de /e
 sudo nano /etc/apache2/sites-available/sitio1.local.conf
 ```
 
-![Captura](<img width="1077" height="147" alt="image" src="https://github.com/user-attachments/assets/d3debdca-bfee-4771-8af8-67faecef68e9" />
-)
+![Captura](https://github.com/user-attachments/assets/d3debdca-bfee-4771-8af8-67faecef68e9)
 
 Pega esta configuración básica:
 
@@ -76,8 +72,7 @@ Pega esta configuración básica:
 </VirtualHost>
 ```
 
-![Captura](<img width="1087" height="406" alt="image" src="https://github.com/user-attachments/assets/5f1264d1-159d-4f6e-bb8f-a1207666c5aa" />
-)
+![Captura](https://github.com/user-attachments/assets/5f1264d1-159d-4f6e-bb8f-a1207666c5aa)
 
 ## Paso 3: Activar el Virtual Host y comprobar la sintaxis de Apache
 Usa la herramienta a2ensite para activar el sitio y apache2ctl configtest para revisar que no haya errores antes de recargar Apache.
@@ -88,8 +83,7 @@ sudo apache2ctl configtest
 sudo systemctl reload apache2
 ```
 
-![Captura](<img width="1085" height="267" alt="image" src="https://github.com/user-attachments/assets/ba25fdf2-5728-4257-b91c-d2a618687fe4" />
-)
+![Captura](https://github.com/user-attachments/assets/ba25fdf2-5728-4257-b91c-d2a618687fe4)
 
 ## Paso 4: Resolver el dominio localmente en /etc/hosts
 Como sitio1.local es un dominio de pruebas local y no está registrado en un DNS público, añade una entrada en /etc/hosts apuntando a 127.0.0.1 para que tu equipo lo resuelva hacia tu servidor local.
@@ -104,8 +98,7 @@ Añade esta línea al final del archivo:
 127.0.0.1   sitio1.local www.sitio1.local
 ```
 
-![Captura](<img width="1082" height="292" alt="image" src="https://github.com/user-attachments/assets/0c2a5e14-27b6-4fd3-92d2-322c25e8fad6" />
-)
+![Captura](https://github.com/user-attachments/assets/0c2a5e14-27b6-4fd3-92d2-322c25e8fad6)
 
 ## Paso 5: Crear sitio2
 Crear el directorio y la página de prueba de sitio2.local
