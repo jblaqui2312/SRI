@@ -108,8 +108,6 @@ sudo mkdir -p /var/www/sitio2.local/public_html
 sudo chown -R $USER:$USER /var/www/sitio2.local/public_html
 ```
 
-![Captura]()
-
 Crea su archivo index.html:
 
 ```Bash
